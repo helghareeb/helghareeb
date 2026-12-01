@@ -14,8 +14,8 @@
   <rect mask="url(#m)" x="327.58" y="55" width="24.58" height="8" fill="#3D6117"/>
   <rect mask="url(#m)" x="352.16" y="55" width="23.33" height="8" fill="#3572A5"/>
   <rect mask="url(#m)" x="375.49" y="55" width="8.06" height="8" fill="#e34c26"/>
-  <rect mask="url(#m)" x="383.55" y="55" width="7.59" height="8" fill="#ff5a03"/>
-  <rect mask="url(#m)" x="391.14" y="55" width="2.57" height="8" fill="#3178c6"/>
+  <rect mask="url(#m)" x="383.54" y="55" width="7.59" height="8" fill="#ff5a03"/>
+  <rect mask="url(#m)" x="391.14" y="55" width="2.58" height="8" fill="#3178c6"/>
   <rect mask="url(#m)" x="393.71" y="55" width="1.29" height="8" fill="#555555"/>
   <circle cx="30" cy="86" r="5" fill="#DA5B0B"/>
   <text x="40" y="90" class="label">Jupyter Notebook <tspan class="value">69.5%</tspan></text>
@@ -33,5 +33,5 @@
   <text x="40" y="165" class="label">TypeScript <tspan class="value">0.7%</tspan></text>
   <circle cx="230" cy="161" r="5" fill="#555555"/>
   <text x="240" y="165" class="label">C <tspan class="value">0.3%</tspan></text>
-  <text x="25" y="188" class="small">Public repositories · updated 30 Nov 2026</text>
+  <text x="25" y="188" class="small">Public repositories · updated 01 Dec 2026</text>
 </svg>
